@@ -1,0 +1,1 @@
+export type EmployeeDirectory = Record<string, string[]>;
